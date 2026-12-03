@@ -574,6 +574,105 @@
     .sama-art::after { top: 70%; left: -35%; }
     .sama-car { position: relative; z-index: 1; width: 78%; max-height: 76%; object-fit: contain; filter: drop-shadow(0 10px 8px rgba(87, 42, 4, 0.3)); }
     .sama-badge { position: absolute; z-index: 2; top: 12px; right: 12px; padding: 6px 8px; border-radius: 4px; background: #fff; color: #73401c; font-size: 0.53rem; font-weight: 800; }
+    .project-card-wide { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+    .project-card-wide .project-preview { aspect-ratio: auto; min-height: 250px; }
+    .project-card-wide .project-card-content { align-self: center; padding: 22px 26px; }
+    .project-card-wide .project-card-content > p { min-height: 0; }
+    .comlaab-art { display: flex; flex-direction: column; padding: 12px; background: radial-gradient(circle at 85% 10%, rgba(120, 92, 230, 0.55), transparent 48%), linear-gradient(150deg, #0b1437, #182c70); color: #fff; }
+    .comlaab-games { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px; margin-top: 10px; }
+    .comlaab-game { padding: 10px 6px; border: 1px solid rgba(255,255,255,0.16); border-radius: 6px; background: rgba(255,255,255,0.08); text-align: center; }
+    .comlaab-game b { display: block; font-size: 1.25rem; line-height: 1; }
+    .comlaab-game span { display: block; margin-top: 6px; font-size: 0.5rem; font-weight: 800; letter-spacing: 0.04em; }
+    .comlaab-game.is-active { border-color: #f4c84a; background: #f4c84a; color: #0b1437; }
+    .comlaab-room { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: auto; padding: 8px 10px; border-radius: 6px; background: rgba(3, 8, 28, 0.45); }
+    .comlaab-players { display: flex; align-items: center; }
+    .comlaab-players i { width: 16px; height: 16px; margin-left: -5px; border: 2px solid #0b1437; border-radius: 50%; background: #7fd1c1; }
+    .comlaab-players i:first-child { margin-left: 0; }
+    .comlaab-players i:nth-child(2) { background: #f39a6b; }
+    .comlaab-players i:nth-child(3) { background: #b59cff; }
+    .comlaab-players i:nth-child(4) { background: #f4c84a; }
+    .comlaab-players i:nth-child(5) { background: #6fb2ff; }
+    .comlaab-players small { margin-left: 8px; color: rgba(255,255,255,0.72); font-size: 0.46rem; font-weight: 800; letter-spacing: 0.04em; }
+    .comlaab-timer { color: #f4c84a; font-size: 0.85rem; font-weight: 800; font-variant-numeric: tabular-nums; }
+    .project-card-wide .comlaab-art { padding: 16px; }
+    .project-card-wide .comlaab-games { flex: 1; gap: 10px; margin: 14px 0; }
+    .project-card-wide .comlaab-game { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 14px 8px; }
+    .project-card-wide .comlaab-game b { font-size: 2.3rem; }
+    .project-card-wide .comlaab-game span { margin-top: 10px; font-size: 0.72rem; }
+    .project-card-wide .comlaab-room { padding: 10px 12px; }
+    .project-card-wide .comlaab-players i { width: 20px; height: 20px; }
+    .project-card-wide .comlaab-players small { font-size: 0.56rem; }
+    .project-card-wide .comlaab-timer { font-size: 1.05rem; }
+    @media (max-width: 900px) {
+      .project-card-wide { grid-column: auto; display: block; }
+      .project-card-wide .project-preview { aspect-ratio: 1.45; min-height: 0; }
+      .project-card-wide .project-card-content { padding: 16px; }
+    }
+    .project-card-reversed .project-preview { order: 2; }
+    .project-card-content p a { color: #24684f; font-weight: 700; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+    .project-card-content p a:hover { color: #a64e20; }
+    .fk-art { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 10px; padding: 12px; background: radial-gradient(circle at 90% 90%, rgba(56, 189, 248, 0.55), transparent 50%), linear-gradient(145deg, #1e3a8a, #2563eb); color: #fff; }
+    .fk-phone { display: flex; flex-direction: column; min-width: 0; padding: 9px; border-radius: 8px; background: #fff; color: #1e3a8a; box-shadow: 0 8px 18px rgba(10, 25, 70, 0.3); }
+    .fk-phone-head { display: flex; justify-content: space-between; gap: 6px; font-size: 0.52rem; font-weight: 800; letter-spacing: 0.04em; }
+    .fk-phone-head small { color: #6b7fa8; font-size: 0.42rem; }
+    .fk-chips { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; margin-top: 8px; }
+    .fk-chips span { padding: 5px 4px; border: 1px solid #dbe5fb; border-radius: 4px; background: #f3f6fe; font-size: 0.46rem; font-weight: 700; text-align: center; }
+    .fk-chips span:first-child { border-color: #2563eb; background: #2563eb; color: #fff; }
+    .fk-msg { display: grid; gap: 5px; margin-top: 8px; padding: 7px; border: 1px solid #dbe5fb; border-radius: 4px; }
+    .fk-msg i { display: block; height: 4px; border-radius: 4px; background: #dfe7f8; }
+    .fk-msg i:nth-child(2) { width: 82%; }
+    .fk-msg i:nth-child(3) { width: 58%; }
+    .fk-attach { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; margin: 6px 0 7px; }
+    .fk-attach span { display: flex; align-items: center; justify-content: center; gap: 4px; padding: 4px; border: 1px dashed #b9c9f0; border-radius: 4px; color: #4a5f8c; font-size: 0.44rem; font-weight: 700; }
+    .fk-attach b { font-size: 0.6rem; }
+    .fk-code-meta { margin-top: 5px; padding: 3px 6px; align-self: flex-start; border-radius: 4px; background: rgba(255,255,255,0.16); font-size: 0.44rem; font-weight: 700; }
+    .project-card-wide .fk-msg { gap: 7px; margin-top: 10px; padding: 10px; }
+    .project-card-wide .fk-msg i { height: 5px; }
+    .project-card-wide .fk-attach { gap: 7px; margin: 9px 0 10px; }
+    .project-card-wide .fk-attach span { padding: 7px 4px; font-size: 0.56rem; }
+    .project-card-wide .fk-attach b { font-size: 0.75rem; }
+    .project-card-wide .fk-code-meta { margin-top: 8px; padding: 4px 8px; font-size: 0.56rem; }
+    .fk-mic { display: flex; align-items: center; gap: 7px; margin-top: auto; padding: 6px 7px; border-radius: 6px; background: #eef3ff; font-size: 0.44rem; font-weight: 800; letter-spacing: 0.04em; }
+    .fk-mic b { display: grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: #2563eb; color: #fff; font-size: 0.62rem; }
+    .fk-track { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+    .fk-offline { align-self: flex-start; padding: 4px 7px; border-radius: 999px; background: rgba(255,255,255,0.18); font-size: 0.42rem; font-weight: 800; letter-spacing: 0.04em; }
+    .fk-code { flex: 1; display: flex; flex-direction: column; padding: 9px; border: 1px solid rgba(255,255,255,0.25); border-radius: 8px; background: rgba(10, 25, 70, 0.35); }
+    .fk-code small { color: rgba(255,255,255,0.72); font-size: 0.42rem; font-weight: 800; letter-spacing: 0.05em; }
+    .fk-code strong { margin-top: 4px; font-size: 0.82rem; letter-spacing: 0.06em; font-variant-numeric: tabular-nums; }
+    .fk-steps { display: grid; gap: 5px; margin-top: auto; padding-top: 8px; }
+    .fk-steps span { position: relative; padding-left: 14px; color: rgba(255,255,255,0.6); font-size: 0.46rem; font-weight: 700; }
+    .fk-steps span::before { content: ""; position: absolute; top: 50%; left: 0; width: 8px; height: 8px; border: 2px solid rgba(255,255,255,0.45); border-radius: 50%; transform: translateY(-50%); box-sizing: border-box; }
+    .fk-steps span.is-done { color: #fff; }
+    .fk-steps span.is-done::before { border-color: #4ade80; background: #4ade80; }
+    .fk-steps span.is-current { color: #fde68a; }
+    .fk-steps span.is-current::before { border-color: #fde68a; }
+    .project-card-wide .fk-art { gap: 14px; padding: 16px; }
+    .project-card-wide .fk-phone { padding: 12px; }
+    .project-card-wide .fk-phone-head { font-size: 0.64rem; }
+    .project-card-wide .fk-phone-head small { font-size: 0.52rem; }
+    .project-card-wide .fk-chips { gap: 7px; margin-top: 12px; }
+    .project-card-wide .fk-chips span { padding: 8px 4px; font-size: 0.6rem; }
+    .project-card-wide .fk-mic { padding: 8px 9px; font-size: 0.56rem; }
+    .project-card-wide .fk-mic b { width: 26px; height: 26px; font-size: 0.8rem; }
+    .project-card-wide .fk-offline { font-size: 0.52rem; }
+    .project-card-wide .fk-code { padding: 12px; }
+    .project-card-wide .fk-code small { font-size: 0.52rem; }
+    .project-card-wide .fk-code strong { font-size: 1.1rem; }
+    .project-card-wide .fk-steps { gap: 8px; }
+    .project-card-wide .fk-steps span { padding-left: 17px; font-size: 0.6rem; }
+    .project-card-wide .fk-steps span::before { width: 10px; height: 10px; }
+    @media (max-width: 900px) {
+      .project-card-wide-keep { grid-column: 1 / -1; display: grid; }
+      .project-card-wide-keep .project-preview { aspect-ratio: auto; min-height: 240px; }
+    }
+    @media (max-width: 600px) {
+      .project-card-wide-keep { display: block; }
+      .project-card-wide-keep .project-preview { aspect-ratio: 1.45; min-height: 0; }
+      .project-card-wide-keep .fk-art { gap: 10px; padding: 12px; }
+      .project-card-wide-keep .fk-msg, .project-card-wide-keep .fk-attach, .project-card-wide-keep .fk-phone-head small { display: none; }
+      .project-card-wide-keep .fk-chips { margin-top: 10px; }
+      .project-card-wide-keep .fk-code-meta { display: none; }
+    }
     .permis-project-cluster { grid-column: 1 / -1; min-width: 0; }
     .permis-cluster-heading { margin: 0 0 15px; }
     .permis-cluster-heading h3 { margin: 0 0 5px; color: #213f42; font-size: 1.2rem; }
@@ -588,6 +687,18 @@
     .permis-portal-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
     .permis-portal-card { display: flex; flex-direction: column; }
     .permis-portal-card .project-preview { aspect-ratio: 1.55; }
+    .permis-highlights { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 18px; }
+    .permis-highlight { padding: 14px 15px; border: 1px solid #e1e9e4; border-radius: 8px; background: #fff; box-shadow: 0 3px 12px rgba(17, 52, 48, 0.05); }
+    .permis-highlight.is-featured { border-color: #c9ddd6; background: #f3f9f6; }
+    .permis-highlight h4 { display: flex; align-items: center; gap: 9px; margin: 0 0 7px; color: #213f42; font-size: 0.95rem; }
+    .permis-highlight h4 b { display: grid; flex: none; width: 30px; height: 30px; place-items: center; border-radius: 7px; background: #edf5f1; font-size: 0.95rem; }
+    .permis-highlight.is-featured h4 b { background: #34745b; }
+    .permis-highlight p { margin: 0; color: #687573; font-size: 0.83rem; line-height: 1.55; }
+    .permis-stack { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; margin-top: 14px; padding: 12px 14px; border: 1px dashed #c9ddd6; border-radius: 8px; }
+    .permis-stack strong { margin-right: 4px; color: #34745b; font-size: 0.69rem; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; }
+    .permis-stack span { padding: 4px 9px; border-radius: 999px; background: #edf5f1; color: #315d52; font-size: 0.74rem; font-weight: 700; }
+    @media (max-width: 900px) { .permis-highlights { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 600px) { .permis-highlights { grid-template-columns: 1fr; } }
     .permis-art { position: absolute; inset: 0; overflow: hidden; background: linear-gradient(135deg, #dce8f1, #b6d2d7); color: #203d4d; }
     .permis-window { position: absolute; inset: 14px; overflow: hidden; border: 1px solid #d5e0e5; border-radius: 7px; background: #fff; box-shadow: 0 7px 18px rgba(22, 53, 65, 0.16); }
     .permis-topbar { display: flex; align-items: center; justify-content: space-between; height: 23px; padding: 0 9px; background: #173d4a; color: #fff; font-size: 0.48rem; font-weight: 800; letter-spacing: 0.04em; }
@@ -2487,10 +2598,29 @@
               </a>
               <div class="project-card-content"><span class="project-type">Mobilité · Transport</span><h3>samaChauffeur</h3><p>Plateforme de réservation de courses privées et partagées, avec suivi du chauffeur en direct, chauffeurs vérifiés et paiement flexible.</p><div class="project-contribution"><h4>Contribution fullstack en équipe</h4><p>Participation aux interfaces de réservation et aux parcours chauffeur/passager, ainsi qu’à l’intégration du suivi de course et des informations de trajet.</p></div><a class="project-link" href="https://samachauffeur-web.onrender.com/" target="_blank" rel="noopener noreferrer">Visiter le projet <span aria-hidden="true">↗</span></a></div>
             </article>
+            <article class="project-card project-card-wide">
+              <a class="project-preview" href="https://saladier.onrender.com/" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir COMLAAB dans un nouvel onglet">
+                <div class="project-art comlaab-art" aria-hidden="true">
+                  <div class="mock-topbar"><span>COMLAAB</span><small>SALON · K7P2Q</small></div>
+                  <div class="comlaab-games"><div class="comlaab-game is-active"><b>🥗</b><span>Saladier</span></div><div class="comlaab-game"><b>🗡️</b><span>Assassin</span></div><div class="comlaab-game"><b>🐺</b><span>Loup-Garou</span></div></div>
+                  <div class="comlaab-room"><div class="comlaab-players"><i></i><i></i><i></i><i></i><i></i><small>5 JOUEURS CONNECTÉS</small></div><span class="comlaab-timer">00:45</span></div>
+                </div>
+              </a>
+              <div class="project-card-content"><span class="project-type">Jeux · Temps réel</span><h3>COMLAAB</h3><p>Plateforme de jeux sociaux multijoueurs (Saladier, Assassin, Loup-Garou) jouable sur plusieurs téléphones : salons par code, rôles secrets envoyés à chaque joueur, écran partagé pour la télévision et classements.</p><div class="project-contribution"><h4>Conception et développement fullstack</h4><p>Application React 19 + TypeScript et serveur Node.js/Express avec Socket.IO : logique de jeu et chronomètres gérés côté serveur, vues filtrées selon le rôle, reconnexion par jeton, historique PostgreSQL et authentification via Neon.</p></div><a class="project-link" href="https://saladier.onrender.com/" target="_blank" rel="noopener noreferrer">Visiter le projet <span aria-hidden="true">↗</span></a></div>
+            </article>
+            <article class="project-card project-card-wide project-card-wide-keep project-card-reversed">
+              <a class="project-preview" href="https://feedback-community.onrender.com/" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir FANKANTA dans un nouvel onglet">
+                <div class="project-art fk-art" aria-hidden="true">
+                  <div class="fk-phone"><div class="fk-phone-head"><span>FANKANTA</span><small>VOTRE AVIS COMPTE</small></div><div class="fk-chips"><span>Santé</span><span>Éducation</span><span>Eau</span><span>Nutrition</span></div><div class="fk-msg"><i></i><i></i><i></i></div><div class="fk-attach"><span><b>📷</b>Photo</span><span><b>📍</b>Position</span></div><div class="fk-mic"><b>🎙</b><span>RÉPONSE VOCALE</span></div></div>
+                  <div class="fk-track"><span class="fk-offline">HORS LIGNE · SYNCHRO AUTO</span><div class="fk-code"><small>CODE DE SUIVI</small><strong>FK-7Q2M</strong><span class="fk-code-meta">Signalement · Eau</span><div class="fk-steps"><span class="is-done">Reçu</span><span class="is-current">En cours</span><span>Résolu</span></div></div></div>
+                </div>
+              </a>
+              <div class="project-card-content"><span class="project-type">Engagement communautaire · Redevabilité</span><h3>FANKANTA</h3><p>Volet « Écoute et suivi des retours communautaires » du <a href="https://www.unicef.org/senegal/recits/aliou-ciss%C3%A9-c%C3%A9l%C3%A8bre-lengagement-des-jeunes-de-la-casamance-en-faveur-de-la-coh%C3%A9sion-sociale" target="_blank" rel="noopener noreferrer">programme FANKANTA</a>, mis en œuvre au Sénégal par l’<a href="https://www.declicsud.org/copy-of-our-projects-item" target="_blank" rel="noopener noreferrer">association DECLIC</a> avec le soutien de l’UNICEF et du PNUD. Les citoyens signalent un problème ou font une suggestion sur la santé, l’éducation, l’eau, la nutrition ou la protection de l’enfance, puis suivent son traitement grâce à un code.</p><div class="project-contribution"><h4>Conception et développement fullstack</h4><p>Trois applications reliées à une même API : un site public React/TypeScript avec questionnaire vocal multilingue, photos, audios, géolocalisation et mode hors ligne ; une API Node.js/Hono avec PostgreSQL (Drizzle) et médias sur Cloudflare R2 ; un tableau de bord Next.js/tRPC pour les agents, avec rôles et permissions.</p></div><a class="project-link" href="https://feedback-community.onrender.com/" target="_blank" rel="noopener noreferrer">Visiter le projet <span aria-hidden="true">↗</span></a></div>
+            </article>
             <section class="permis-project-cluster" aria-labelledby="permis-project-title">
               <div class="permis-cluster-heading">
-                <h3 id="permis-project-title">Permis · Une plateforme, quatre espaces connectés</h3>
-                <p>Chaque espace a son propre parcours; tous s’appuient sur la même plateforme pour relier gestion, formation et services aux clients.</p>
+                <h3 id="permis-project-title">Permis · Apprentissage de la conduite et location automobile</h3>
+                <p>Une plateforme complète de préparation au permis de conduire, doublée d’un service de location de véhicules. Chaque espace a son propre parcours, et tous s’appuient sur la même API.</p>
               </div>
               <div class="permis-flow" aria-label="Une plateforme Permis relie l’auto-école, les élèves, les clients et l’agence de location">
                 <div class="permis-flow-core"><span>API</span>Plateforme PERMIS</div>
@@ -2509,7 +2639,7 @@
                       </div>
                     </div>
                   </a>
-                  <div class="project-card-content"><span class="project-type">Formation</span><h3>Espace Auto-École</h3><p>Publier les cours et suivre la progression des élèves depuis un espace de gestion dédié.</p><a class="project-link" href="https://permis-backend-6ddi.onrender.com/autoecole" target="_blank" rel="noopener noreferrer">Visiter l’espace <span aria-hidden="true">↗</span></a></div>
+                  <div class="project-card-content"><span class="project-type">Formation</span><h3>Espace Auto-École</h3><p>Gérer les élèves et leurs accès, publier cours et documents, traiter les demandes d’inscription et suivre résultats, simulations et Dawal Race. Profil public avec avis.</p><a class="project-link" href="https://permis-backend-6ddi.onrender.com/autoecole" target="_blank" rel="noopener noreferrer">Visiter l’espace <span aria-hidden="true">↗</span></a></div>
                 </article>
                 <article class="project-card permis-portal-card">
                   <a class="project-preview" href="https://permis-backend-6ddi.onrender.com/espace-eleve" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir l’espace Élève dans un nouvel onglet">
@@ -2523,7 +2653,7 @@
                       </div>
                     </div>
                   </a>
-                  <div class="project-card-content"><span class="project-type">Formation · Élève</span><h3>Espace Élève</h3><p>Accéder à son espace de formation pour retrouver ses cours et consulter sa progression.</p><a class="project-link" href="https://permis-backend-6ddi.onrender.com/espace-eleve" target="_blank" rel="noopener noreferrer">Visiter l’espace <span aria-hidden="true">↗</span></a></div>
+                  <div class="project-card-content"><span class="project-type">Formation · Élève</span><h3>Espace Élève</h3><p>Passer les examens du code, suivre ses résultats et les cours de son auto-école, s’entraîner sur le simulateur et défier d’autres élèves dans Dawal Race.</p><a class="project-link" href="https://permis-backend-6ddi.onrender.com/espace-eleve" target="_blank" rel="noopener noreferrer">Visiter l’espace <span aria-hidden="true">↗</span></a></div>
                 </article>
                 <article class="project-card permis-portal-card">
                   <a class="project-preview" href="https://permis-backend-6ddi.onrender.com/location" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir Mon espace location dans un nouvel onglet">
@@ -2538,7 +2668,7 @@
                       </div>
                     </div>
                   </a>
-                  <div class="project-card-content"><span class="project-type">Espace client · Location</span><h3>Mon espace location</h3><p>Un espace client pour retrouver ses demandes de véhicules, échanger avec l’agence et consulter ses factures.</p><a class="project-link" href="https://permis-backend-6ddi.onrender.com/location" target="_blank" rel="noopener noreferrer">Visiter l’espace <span aria-hidden="true">↗</span></a></div>
+                  <div class="project-card-content"><span class="project-type">Espace client · Location</span><h3>Mon espace location</h3><p>Un espace client pour suivre ses demandes de location, échanger avec l’agence par messagerie et retrouver ses factures.</p><a class="project-link" href="https://permis-backend-6ddi.onrender.com/location" target="_blank" rel="noopener noreferrer">Visiter l’espace <span aria-hidden="true">↗</span></a></div>
                 </article>
                 <article class="project-card permis-portal-card">
                   <a class="project-preview" href="https://permis-backend-6ddi.onrender.com/agencelocation" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir l’espace Agence de Location dans un nouvel onglet">
@@ -2552,9 +2682,11 @@
                       </div>
                     </div>
                   </a>
-                  <div class="project-card-content"><span class="project-type">Gestion de flotte</span><h3>Espace Agence de Location</h3><p>Gérer les véhicules, catégories, tarifs journaliers, disponibilités et photos depuis le portail agence.</p><a class="project-link" href="https://permis-backend-6ddi.onrender.com/agencelocation" target="_blank" rel="noopener noreferrer">Visiter l’espace <span aria-hidden="true">↗</span></a></div>
+                  <div class="project-card-content"><span class="project-type">Gestion de flotte</span><h3>Espace Agence de Location</h3><p>Gérer le catalogue de véhicules (photos, documents, tarifs, disponibilités), traiter les demandes avec un agenda, échanger avec les clients et éditer les factures en PDF.</p><a class="project-link" href="https://permis-backend-6ddi.onrender.com/agencelocation" target="_blank" rel="noopener noreferrer">Visiter l’espace <span aria-hidden="true">↗</span></a></div>
                 </article>
               </div>
+              <div class="permis-highlights"><article class="permis-highlight"><h4><b aria-hidden="true">📝</b>Code de la route</h4><p>Examens et entraînements au code, résultats et historique ; les questions et options sont créées depuis l’administration.</p></article><article class="permis-highlight"><h4><b aria-hidden="true">🚗</b>Simulateur de conduite</h4><p>Parcours de conduite pour s’entraîner, avec un suivi des simulations de chaque élève par son auto-école.</p></article><article class="permis-highlight is-featured"><h4><b aria-hidden="true">🏁</b>Dawal Race</h4><p>Course multijoueur en temps réel (2 à 4 élèves, code de salle, décompte). Le classement récompense la conduite : excès de vitesse, infractions et contrôle anti-téléportation peuvent faire gagner un élève plus lent mais plus prudent.</p></article><article class="permis-highlight"><h4><b aria-hidden="true">🔑</b>Location automobile</h4><p>Catalogue de véhicules avec photos et disponibilités, demandes de location, agenda, messagerie client et factures exportées en PDF.</p></article><article class="permis-highlight"><h4><b aria-hidden="true">📱</b>Application mobile / PWA</h4><p>Application Expo/React Native exportée en PWA et servie directement par le serveur Express.</p></article><article class="permis-highlight"><h4><b aria-hidden="true">🛡️</b>Administration</h4><p>Gestion des auto-écoles, des agences et des utilisateurs, création des examens, consultation des soumissions et statistiques générales.</p></article></div>
+              <div class="permis-stack"><strong>Stack technique</strong><span>Node.js / Express 5</span><span>PostgreSQL (Supabase)</span><span>JWT & bcrypt</span><span>Socket.IO</span><span>Multer</span><span>PDFKit</span><span>Expo / React Native</span><span>Render</span></div>
             </section>
           </div>
         </section>
@@ -3084,11 +3216,37 @@
       'Application web de gestion financière pensée pour simplifier le quotidien des commerçants, avec un parcours d’accès dédié et une interface de suivi.': 'A financial management web app designed to simplify merchants’ daily operations, with a dedicated sign-in flow and tracking interface.',
       'Participation au parcours d’accès commerçant et aux interfaces de suivi financier, avec intégration des données de gestion entre l’interface et les services de l’application.': 'Contributed to the merchant sign-in flow and financial tracking interfaces, connecting management data between the interface and application services.',
       'CHAUFFEUR EN ROUTE · 4 MIN': 'DRIVER ON THE WAY · 4 MIN',
+      'SALON · K7P2Q': 'ROOM · K7P2Q',
+      'Loup-Garou': 'Werewolf',
+      '5 JOUEURS CONNECTÉS': '5 PLAYERS ONLINE',
+      'VOTRE AVIS COMPTE': 'YOUR VOICE MATTERS',
+      'Santé': 'Health',
+      'Éducation': 'Education',
+      'Eau': 'Water',
+      'RÉPONSE VOCALE': 'VOICE ANSWER',
+      'Position': 'Location',
+      'Signalement · Eau': 'Report · Water',
+      'HORS LIGNE · SYNCHRO AUTO': 'OFFLINE · AUTO SYNC',
+      'CODE DE SUIVI': 'TRACKING CODE',
+      'Reçu': 'Received',
+      'En cours': 'In progress',
+      'Résolu': 'Resolved',
+      'Engagement communautaire · Redevabilité': 'Community engagement · Accountability',
+      'Volet « Écoute et suivi des retours communautaires » du': 'The “Community feedback listening and follow-up” component of the',
+      'programme FANKANTA': 'FANKANTA programme',
+      ', mis en œuvre au Sénégal par l’': ', implemented in Senegal by the ',
+      'association DECLIC': 'DECLIC association',
+      'avec le soutien de l’UNICEF et du PNUD. Les citoyens signalent un problème ou font une suggestion sur la santé, l’éducation, l’eau, la nutrition ou la protection de l’enfance, puis suivent son traitement grâce à un code.': 'with support from UNICEF and UNDP. Citizens report an issue or make a suggestion about health, education, water, nutrition or child protection, then follow how it is handled with a tracking code.',
+      'Trois applications reliées à une même API : un site public React/TypeScript avec questionnaire vocal multilingue, photos, audios, géolocalisation et mode hors ligne ; une API Node.js/Hono avec PostgreSQL (Drizzle) et médias sur Cloudflare R2 ; un tableau de bord Next.js/tRPC pour les agents, avec rôles et permissions.': 'Three applications sharing one API: a React/TypeScript public site with a multilingual voice questionnaire, photo and audio uploads, geolocation and offline mode; a Node.js/Hono API with PostgreSQL (Drizzle) and media stored on Cloudflare R2; and a Next.js/tRPC dashboard for field agents, with roles and permissions.',
+      'Jeux · Temps réel': 'Games · Real-time',
+      'Plateforme de jeux sociaux multijoueurs (Saladier, Assassin, Loup-Garou) jouable sur plusieurs téléphones : salons par code, rôles secrets envoyés à chaque joueur, écran partagé pour la télévision et classements.': 'A real-time multiplayer party-game platform (Saladier, Assassin, Werewolf) played across several phones: rooms joined by code, secret roles sent to each player, a shared TV screen and leaderboards.',
+      'Conception et développement fullstack': 'Full-stack design and development',
+      'Application React 19 + TypeScript et serveur Node.js/Express avec Socket.IO : logique de jeu et chronomètres gérés côté serveur, vues filtrées selon le rôle, reconnexion par jeton, historique PostgreSQL et authentification via Neon.': 'React 19 + TypeScript app and Node.js/Express server with Socket.IO: server-side game logic and timers, role-filtered views, token-based reconnection, PostgreSQL history and authentication with Neon.',
       'Mobilité · Transport': 'Mobility · Transportation',
       'Plateforme de réservation de courses privées et partagées, avec suivi du chauffeur en direct, chauffeurs vérifiés et paiement flexible.': 'A private and shared ride-booking platform with live driver tracking, verified drivers, and flexible payment options.',
       'Participation aux interfaces de réservation et aux parcours chauffeur/passager, ainsi qu’à l’intégration du suivi de course et des informations de trajet.': 'Contributed to booking interfaces and driver/passenger journeys, as well as integrating live ride tracking and trip details.',
-      'Permis · Une plateforme, quatre espaces connectés': 'Permis · One platform, four connected portals',
-      'Chaque espace a son propre parcours; tous s’appuient sur la même plateforme pour relier gestion, formation et services aux clients.': 'Each portal has its own workflow; all use the same platform to connect management, training, and customer services.',
+      'Permis · Apprentissage de la conduite et location automobile': 'Permis · Driving education and car rental',
+      'Une plateforme complète de préparation au permis de conduire, doublée d’un service de location de véhicules. Chaque espace a son propre parcours, et tous s’appuient sur la même API.': 'A complete driving-licence preparation platform with a built-in vehicle rental service. Each portal has its own journey, and all of them share the same API.',
       'Une plateforme Permis relie l’auto-école, les élèves, les clients et l’agence de location': 'The Permis platform connects the driving school, students, customers, and rental agency',
       'Plateforme PERMIS': 'PERMIS Platform',
       'Client · mobile': 'Customer · mobile',
@@ -3100,10 +3258,10 @@
       'Mes cours': 'My lessons',
       'à consulter': 'to review',
       'personnel': 'personal',
-      'Accéder à son espace de formation pour retrouver ses cours et consulter sa progression.': 'Access a personal training space to find lessons and track learning progress.',
+      'Passer les examens du code, suivre ses résultats et les cours de son auto-école, s’entraîner sur le simulateur et défier d’autres élèves dans Dawal Race.': 'Take theory exams, track results and lessons from your driving school, practise on the simulator and challenge other students in Dawal Race.',
       'Mon espace location': 'My Rental Space',
       'Espace client · Location': 'Customer portal · Rental',
-      'Un espace client pour retrouver ses demandes de véhicules, échanger avec l’agence et consulter ses factures.': 'A customer portal to track vehicle requests, message the agency, and view invoices.',
+      'Un espace client pour suivre ses demandes de location, échanger avec l’agence par messagerie et retrouver ses factures.': 'A customer portal to track rental requests, message the agency and find invoices.',
       'MON ESPACE LOCATION': 'MY RENTAL SPACE',
       'Véhicules': 'Vehicles',
       'Mes demandes': 'My requests',
@@ -3126,7 +3284,7 @@
       'PROGRÈS': 'PROGRESS',
       'par élève': 'per student',
       'Formation': 'Training',
-      'Publier les cours et suivre la progression des élèves depuis un espace de gestion dédié.': 'Publish lessons and track student progress from a dedicated management portal.',
+      'Gérer les élèves et leurs accès, publier cours et documents, traiter les demandes d’inscription et suivre résultats, simulations et Dawal Race. Profil public avec avis.': 'Manage students and their access, publish lessons and documents, handle enrolment requests and track results, simulations and Dawal Race. Public profile with reviews.',
       'Visiter l’espace': 'Visit portal',
       'Application mobile · Client': 'Mobile app · Customer',
       'Parcourir les véhicules disponibles': 'Browse available vehicles',
@@ -3141,7 +3299,7 @@
       'prix / jour': 'price / day',
       'tarif / jour': 'daily rate',
       'Places · disponibilité': 'Seats · availability',
-      'Gérer les véhicules, catégories, tarifs journaliers, disponibilités et photos depuis le portail agence.': 'Manage vehicles, categories, daily rates, availability, and photos from the agency portal.',
+      'Gérer le catalogue de véhicules (photos, documents, tarifs, disponibilités), traiter les demandes avec un agenda, échanger avec les clients et éditer les factures en PDF.': 'Manage the vehicle catalogue (photos, documents, rates, availability), handle requests with a calendar, message customers and issue PDF invoices.',
       'Déploiement & données': 'Deployment & data',
       'Les services que j’utilise pour mettre en ligne des applications et gérer leur stockage.': 'Services I use to deploy applications and manage their data.',
       'Illustrations de présentation des environnements.': 'Illustrations of the platforms and environments.',
@@ -3298,6 +3456,19 @@
       'Ouvrir DATA LINK dans un nouvel onglet': 'Open DATA LINK in a new tab',
       'Ouvrir NOPPAL dans un nouvel onglet': 'Open NOPPAL in a new tab',
       'Ouvrir samaChauffeur dans un nouvel onglet': 'Open samaChauffeur in a new tab',
+      'Ouvrir COMLAAB dans un nouvel onglet': 'Open COMLAAB in a new tab',
+      'Ouvrir FANKANTA dans un nouvel onglet': 'Open FANKANTA in a new tab',
+      'Code de la route': 'Highway code',
+      'Examens et entraînements au code, résultats et historique ; les questions et options sont créées depuis l’administration.': 'Theory exams and practice tests with results and history; questions and answer options are created from the admin panel.',
+      'Simulateur de conduite': 'Driving simulator',
+      'Parcours de conduite pour s’entraîner, avec un suivi des simulations de chaque élève par son auto-école.': 'Driving routes for practice, with each student’s simulator sessions tracked by their driving school.',
+      'Course multijoueur en temps réel (2 à 4 élèves, code de salle, décompte). Le classement récompense la conduite : excès de vitesse, infractions et contrôle anti-téléportation peuvent faire gagner un élève plus lent mais plus prudent.': 'A real-time multiplayer race (2 to 4 students, room code, countdown). Rankings reward good driving: speeding, violations and anti-teleport checks mean a slower but safer student can win.',
+      'Location automobile': 'Car rental',
+      'Catalogue de véhicules avec photos et disponibilités, demandes de location, agenda, messagerie client et factures exportées en PDF.': 'A vehicle catalogue with photos and availability, rental requests, a calendar, customer messaging and invoices exported as PDF.',
+      'Application mobile / PWA': 'Mobile app / PWA',
+      'Application Expo/React Native exportée en PWA et servie directement par le serveur Express.': 'An Expo/React Native app exported as a PWA and served directly by the Express server.',
+      'Gestion des auto-écoles, des agences et des utilisateurs, création des examens, consultation des soumissions et statistiques générales.': 'Manage driving schools, agencies and users, create exams, review submissions and view overall statistics.',
+      'Stack technique': 'Tech stack',
       'Illustration du dashboard Render avec service Web en ligne': 'Illustration of the Render dashboard with a live web service',
       'Illustration de tables relationnelles dans Supabase': 'Illustration of relational tables in Supabase',
       'Illustration d’un environnement PythonAnywhere avec fichiers et code Python': 'Illustration of a PythonAnywhere environment with files and Python code',
